@@ -48,6 +48,7 @@ Decks used in the face-to-face class, each in English and Korean. `W07` is the t
 | GNN · Agents — Workbook | Week 15 | [EN](W15_GNN_Agents_Workbook_EN.pdf) · [KR](W15_GNN_Agents_Workbook_KR.pdf) | 5 |
 | Integration and Final Project | Week 16 | [EN](W16_Integration_Final_Project_EN.pdf) · [KR](W16_Integration_Final_Project_KR.pdf) | 20 |
 | Integration and Final Project — Workbook | Week 16 | [EN](W16_Integration_Final_Project_Workbook_EN.pdf) · [KR](W16_Integration_Final_Project_Workbook_KR.pdf) | 5 |
+| The Future of Quant: AI and Prediction Markets | Week 16 | [EN](W16-1_AI_and_Prediction_Markets_EN.pdf) | 52 |
 | Privacy-Preserving Machine Learning (PPML) | Special | [EN](Special_PPML_Privacy_Preserving_ML_EN.pdf) · [KR](Special_PPML_Privacy_Preserving_ML_KR.pdf) | 64 |
 | PPML — Workbook | Special | [EN](Special_PPML_Workbook_EN.pdf) · [KR](Special_PPML_Workbook_KR.pdf) | 11 |
 | Adversarial Attacks and Defenses in Financial AI | Special | [EN](Special_Adversarial_Attacks_Finance_AI_EN.pdf) · [KR](Special_Adversarial_Attacks_Finance_AI_KR.pdf) | 44 |

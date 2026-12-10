@@ -21,7 +21,7 @@ Financial Machine Learning*, and *Causal Factor Investing* — and carried throu
 three industrial applications: product recommendation, fraud detection, and an AI
 chatbot.
 
-**172 PDFs · 5,451 slides · 45 practice data files.** For each of the sixteen units a
+**173 PDFs · 5,503 slides · 45 practice data files.** For each of the sixteen units a
 primer, a lecture deck and a problem set; plus the syllabus, a midterm practice set with its answer key and cheat sheet, the final project brief and pre-study,
 four special sessions, five supplementary packages in English and Korean, and the
 companion Colab notebook the labs run from. **Only
@@ -219,6 +219,7 @@ Decks used in the face-to-face class (`lecture_sd/`), each in English and Korean
 | GNN · Agents — Workbook | Week 15 | [EN](lecture_sd/W15_GNN_Agents_Workbook_EN.pdf) · [KR](lecture_sd/W15_GNN_Agents_Workbook_KR.pdf) | 5 |
 | Integration and Final Project | Week 16 | [EN](lecture_sd/W16_Integration_Final_Project_EN.pdf) · [KR](lecture_sd/W16_Integration_Final_Project_KR.pdf) | 20 |
 | Integration and Final Project — Workbook | Week 16 | [EN](lecture_sd/W16_Integration_Final_Project_Workbook_EN.pdf) · [KR](lecture_sd/W16_Integration_Final_Project_Workbook_KR.pdf) | 5 |
+| The Future of Quant: AI and Prediction Markets | Week 16 | [EN](lecture_sd/W16-1_AI_and_Prediction_Markets_EN.pdf) | 52 |
 | Privacy-Preserving Machine Learning (PPML) | Special | [EN](lecture_sd/Special_PPML_Privacy_Preserving_ML_EN.pdf) · [KR](lecture_sd/Special_PPML_Privacy_Preserving_ML_KR.pdf) | 64 |
 | PPML — Workbook | Special | [EN](lecture_sd/Special_PPML_Workbook_EN.pdf) · [KR](lecture_sd/Special_PPML_Workbook_KR.pdf) | 11 |
 | Adversarial Attacks and Defenses in Financial AI | Special | [EN](lecture_sd/Special_Adversarial_Attacks_Finance_AI_EN.pdf) · [KR](lecture_sd/Special_Adversarial_Attacks_Finance_AI_KR.pdf) | 44 |

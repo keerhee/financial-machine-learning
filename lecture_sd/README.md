@@ -41,6 +41,9 @@ Decks used in the face-to-face class, each in English and Korean. `W07` is the t
 | Fairness in Financial AI | Week 14 | [EN](W14_Fairness_Financial_AI_EN.pdf) · [KR](W14_Fairness_Financial_AI_KR.pdf) | 58 |
 | Fairness in Financial AI — Workbook | Week 14 | [EN](W14_Fairness_Financial_AI_Workbook_EN.pdf) · [KR](W14_Fairness_Financial_AI_Workbook_KR.pdf) | 14 |
 | Causal Inference and Finance | Week 14 | [EN](W14_Causal_Inference_Finance_EN.pdf) · [KR](W14_Causal_Inference_Finance_KR.pdf) | 84 |
+| Simpson's Paradox and Causal Inference | Week 14 | [EN](W14-1_Simpson_Paradox_Causal_Inference_EN.pdf) · [KR](W14-1_Simpson_Paradox_Causal_Inference_KR.pdf) | 49 |
+| Simpson's Paradox — Workbook | Week 14 | [EN](W14-1_Simpson_Paradox_Workbook_EN.pdf) · [KR](W14-1_Simpson_Paradox_Workbook_KR.pdf) | 13 |
+| Does Ice Cream Cause Drowning? — Causal Inference, Basic | Week 14 | [EN](W14-1_Causal_Inference_Basic_EN.pdf) · [KR](W14-1_Causal_Inference_Basic_KR.pdf) | 52 |
 | GNN · Agents | Week 15 | [EN](W15_GNN_Agents_EN.pdf) · [KR](W15_GNN_Agents_KR.pdf) | 17 |
 | GNN · Agents — Workbook | Week 15 | [EN](W15_GNN_Agents_Workbook_EN.pdf) · [KR](W15_GNN_Agents_Workbook_KR.pdf) | 5 |
 | Integration and Final Project | Week 16 | [EN](W16_Integration_Final_Project_EN.pdf) · [KR](W16_Integration_Final_Project_KR.pdf) | 20 |
